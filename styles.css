@@ -24,6 +24,24 @@ body{
     linear-gradient(0deg, rgba(30,116,215,.06) 1px, transparent 1px);
   background-size:auto,auto,auto,48px 48px,48px 48px;
 }
+.site-header {
+  text-align: center;
+  padding: 60px 20px 30px;
+  background: linear-gradient(180deg, #d9ecff, #eef6ff);
+}
+
+.site-header h1 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #0b3763;
+  margin: 0 0 10px;
+}
+
+.site-header p {
+  font-size: 1.2rem;
+  color: #426b8a;
+  margin: 0;
+}
 
 .members-container{
   max-width:1200px;
@@ -114,3 +132,4 @@ body{
   .member-card{height:340px}
   .front img{width:108px;height:108px}
 }
+
